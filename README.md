@@ -37,6 +37,7 @@ construindo APIs, regras de negócio, integrações e interfaces web com React.
 ### Backend
 
 * ☕ **Java**
+* 🐍 **Python**
 * 🌱 **Spring Boot**
 * 🔐 **Spring Security**
 * 🗃️ **JPA / Hibernate**
@@ -50,6 +51,7 @@ construindo APIs, regras de negócio, integrações e interfaces web com React.
 ### Frontend
 
 * ⚛️ **React**
+* ⚛️ **Angular**
 * 🟨 **JavaScript**
 * ⚡ **Vite**
 * 🎨 **CSS**
