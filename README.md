@@ -23,12 +23,13 @@
 Tenho experiência prática construindo <strong>APIs REST</strong>, trabalhando com autenticação e autorização, persistência de dados e integração com interfaces em <strong>React e Angular</strong>. Também utilizo ferramentas de IA como apoio ao desenvolvimento, mantendo a revisão técnica e a compreensão do código como parte do processo.
 
 <strong>Minha linha de pensamento:</strong> tecnologia é ferramenta; resolver o problema é o objetivo. 🚀
-<h2>🎯 O que posso agregar</h2>- <strong>Backend e APIs:</strong> criação de endpoints REST, serviços, regras de negócio e integração entre sistemas.
-- <strong>Segurança:</strong> autenticação e autorização com Spring Security, JWT, BCrypt e controle de acesso por perfis.
-- <strong>Banco de dados:</strong> modelagem relacional, persistência e consultas com Spring Data JPA, Hibernate e SQL.
-- <strong>Desenvolvimento Full Stack:</strong> integração entre APIs e interfaces web com React e Angular.
-- <strong>Qualidade:</strong> organização em camadas e testes automatizados com JUnit e Mockito.
-- <strong>IA aplicada:</strong> estudando como integrar modelos e serviços de inteligência artificial a aplicações e APIs para criar funcionalidades úteis.
+<h2>🎯 O que posso agregar</h2>- <strong>Transformação de processos em soluções:</strong> entender necessidades do negócio e convertê-las em funcionalidades que simplificam tarefas e resolvem problemas reais.
+- <strong>Integração entre sistemas:</strong> conectar plataformas, serviços e fontes de dados para que as informações circulem de forma consistente.
+- <strong>Segurança e controle de acesso:</strong> estruturar autenticação, permissões e fluxos protegidos, respeitando o papel de cada usuário.
+- <strong>Organização e confiabilidade dos dados:</strong> estruturar informações, aplicar validações e manter a consistência das operações.
+- <strong>Experiências digitais completas:</strong> contribuir desde a lógica por trás da aplicação até a experiência de quem utiliza a solução.
+- <strong>Qualidade e evolução contínua:</strong> desenvolver pensando em manutenção, testes, tratamento de falhas e melhorias futuras.
+- <strong>Soluções com inteligência artificial:</strong> estudando formas de incorporar recursos de IA a produtos e processos, com foco em utilidade prática.
 <h2>🧰 Tecnologias e ferramentas</h2><h3>Backend</h3><p>
   <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
