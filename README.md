@@ -100,11 +100,6 @@ Afinal, cada equipe tem seus desafios — e aprender uma stack nova faz parte do
 <p>
   <a href="https://linkedin.com/in/gabrielassis0001">LinkedIn</a> ·
   <a href="https://gabriel-assiss.github.io/meu-portifolio/">Portfólio</a> ·
-</p>🐍 Minha atividade no GitHub
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gabriel-assiss/gabriel-assiss/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gabriel-assiss/gabriel-assiss/output/github-contribution-grid-snake.svg" />
-  <img alt="Animação da cobrinha percorrendo meu gráfico de contribuições do GitHub" src="https://raw.githubusercontent.com/gabriel-assiss/gabriel-assiss/output/github-contribution-grid-snake.svg" />
-</picture><div align="center">
+</p><div align="center">
   <sub>Obrigado por passar por aqui! Explore os projetos, confira o código e, se fizer sentido, vamos trocar uma ideia. ☕</sub>
 </div>
