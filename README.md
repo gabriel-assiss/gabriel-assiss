@@ -25,14 +25,14 @@ Sou desenvolvedor Full Stack, com maior afinidade por Backend, especialmente com
 Tenho experiência prática construindo APIs REST, trabalhando com autenticação e autorização, persistência de dados e integração com interfaces em React e Angular. Também utilizo ferramentas de IA como apoio ao desenvolvimento, mantendo a revisão técnica e a compreensão do código como parte do processo.
 
 Minha linha de pensamento: tecnologia é ferramenta; resolver o problema é o objetivo. 🚀
-🧩 O que posso agregar
+🎯 O que posso agregar
 - Backend e APIs: criação de endpoints REST, serviços, regras de negócio e integração entre sistemas.
 - Segurança: autenticação e autorização com Spring Security, JWT, BCrypt e controle de acesso por perfis.
 - Banco de dados: modelagem relacional, persistência e consultas com Spring Data JPA, Hibernate e SQL.
 - Desenvolvimento Full Stack: integração entre APIs e interfaces web com React e Angular.
 - Qualidade: organização em camadas e testes automatizados com JUnit e Mockito.
 - IA aplicada: estudando como integrar modelos e serviços de inteligência artificial a aplicações e APIs para criar funcionalidades úteis.
-🛠️ Tecnologias e ferramentas
+🧰 Tecnologias e ferramentas
 Backend
 <p>
   <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
@@ -43,8 +43,7 @@ Backend
   <img src="https://img.shields.io/badge/REST_APIs-005571?style=flat-square" alt="REST APIs" />
   <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT" />
   <img src="https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white" alt="Maven" />
-</p>
-Frontend
+</p>Frontend
 <p>
   <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" alt="Angular" />
@@ -52,8 +51,7 @@ Frontend
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=000" alt="JavaScript" />
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
-</p>
-Banco de dados, testes e ferramentas
+</p>Banco de dados, testes e ferramentas
 <p>
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
@@ -63,8 +61,7 @@ Banco de dados, testes e ferramentas
   <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" alt="Postman" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-</p>
-Em estudo
+</p>Em estudo
 <p>
   <img src="https://img.shields.io/badge/Integração_de_IA-Em_estudo-7B61FF?style=flat-square" alt="Integração de IA em estudo" />
 </p>🚀 Projetos em destaque
@@ -86,14 +83,14 @@ Aplicação web que consulta o clima de cidades em tempo real por meio de uma AP
 Stack: React · Vite · JavaScript · CSS · OpenWeather API
 
 Código: Repositório
-🧠 Como gosto de trabalhar
+🧠 Como trabalho
 - Primeiro entendo o problema e as regras de negócio; depois penso na implementação.
 - Busco código organizado, responsabilidades bem definidas e soluções que possam evoluir.
 - Considero segurança, validação e tratamento de erros parte do desenvolvimento — não acabamento.
 - Uso IA para acelerar etapas e explorar soluções, sem terceirizar meu entendimento ou minhas decisões técnicas.
 📚 Aprendizado em andamento
 Sigo explorando integração de IA em aplicações, conectando modelos e serviços inteligentes a APIs e funcionalidades reais. Também continuo evoluindo em testes automatizados, arquitetura e práticas de desenvolvimento e entrega de software.
-🤝 Vamos conversar?
+🤝 Vamos conversar
 Backend é minha principal afinidade, mas meu interesse por desenvolvimento não termina nele. Estou aberto a oportunidades em Backend, Frontend e Full Stack, e também a trabalhar com novas linguagens, frameworks e tecnologias.
 
 Afinal, cada equipe tem seus desafios — e aprender uma stack nova faz parte do trabalho. Meu foco é resolver o problema, não defender uma linguagem. 😄
