@@ -31,6 +31,7 @@ Tenho experiência prática construindo <strong>APIs REST</strong>, trabalhando 
 - <strong>IA aplicada:</strong> estudando como integrar modelos e serviços de inteligência artificial a aplicações e APIs para criar funcionalidades úteis.
 <h2>🧰 Tecnologias e ferramentas</h2><h3>Backend</h3><p>
   <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
   <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white" alt="Spring Security" />
   <img src="https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=flat-square&logo=spring&logoColor=white" alt="Spring Data JPA" />
