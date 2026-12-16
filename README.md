@@ -62,11 +62,11 @@ Banco de dados, testes e ferramentas
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" alt="Postman" />
-</p>
-Em aprofundamento
-<p>
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/IA_aplicada-Em_estudo-7B61FF?style=flat-square" alt="IA aplicada em estudo" />
+</p>
+Em estudo
+<p>
+  <img src="https://img.shields.io/badge/Integração_de_IA-Em_estudo-7B61FF?style=flat-square" alt="Integração de IA em estudo" />
 </p>🚀 Projetos em destaque
 📦 Sistema de Estoque
 Aplicação de gestão de estoque com funcionalidades para produtos, categorias, fornecedores, compras e movimentações. Projeto com foco em regras de negócio, organização do backend e integração com interface web.
@@ -92,7 +92,7 @@ Código: Repositório
 - Considero segurança, validação e tratamento de erros parte do desenvolvimento — não acabamento.
 - Uso IA para acelerar etapas e explorar soluções, sem terceirizar meu entendimento ou minhas decisões técnicas.
 📚 Aprendizado em andamento
-Estou aprofundando meus conhecimentos em Docker e containerização, além de estudar integração de IA em aplicações — conectando modelos e serviços inteligentes a APIs e funcionalidades reais. Também sigo evoluindo em testes automatizados, arquitetura e práticas de desenvolvimento e entrega de software.
+Sigo explorando integração de IA em aplicações, conectando modelos e serviços inteligentes a APIs e funcionalidades reais. Também continuo evoluindo em testes automatizados, arquitetura e práticas de desenvolvimento e entrega de software.
 🤝 Vamos conversar?
 Backend é minha principal afinidade, mas meu interesse por desenvolvimento não termina nele. Estou aberto a oportunidades em Backend, Frontend e Full Stack, e também a trabalhar com novas linguagens, frameworks e tecnologias.
 
@@ -100,6 +100,11 @@ Afinal, cada equipe tem seus desafios — e aprender uma stack nova faz parte do
 <p>
   <a href="https://linkedin.com/in/gabrielassis0001">LinkedIn</a> ·
   <a href="https://gabriel-assiss.github.io/meu-portifolio/">Portfólio</a> ·
-</p><div align="center">
+</p>🐍 Minha atividade no GitHub
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gabriel-assiss/gabriel-assiss/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gabriel-assiss/gabriel-assiss/output/github-contribution-grid-snake.svg" />
+  <img alt="Animação da cobrinha percorrendo meu gráfico de contribuições do GitHub" src="https://raw.githubusercontent.com/gabriel-assiss/gabriel-assiss/output/github-contribution-grid-snake.svg" />
+</picture><div align="center">
   <sub>Obrigado por passar por aqui! Explore os projetos, confira o código e, se fizer sentido, vamos trocar uma ideia. ☕</sub>
 </div>
