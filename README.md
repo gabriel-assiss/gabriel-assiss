@@ -27,6 +27,7 @@ Meu objetivo: escrever software que funcione bem hoje e continue fazendo sentido
 - Dados: modelagem relacional, persistência e consultas com Spring Data JPA, Hibernate e SQL.
 - Full Stack: integração de APIs com interfaces em React e Angular, conectando a experiência do usuário à lógica da aplicação.
 - Qualidade: organização em camadas, testes automatizados com JUnit e Mockito e validação de fluxos.
+- IA aplicada: estudando integração de recursos de inteligência artificial em aplicações e APIs, conectando novas capacidades a soluções reais.
 - Produtividade: Git, Maven, Postman e ferramentas de IA aplicadas com revisão técnica.
 🛠️ Tecnologias e ferramentas
 <table>
@@ -90,13 +91,17 @@ Aplicação web em React que consulta informações meteorológicas em tempo rea
 - Testar o comportamento da aplicação, não apenas verificar se o código compila.
 - Usar IA como ferramenta de apoio, mantendo responsabilidade sobre as decisões técnicas e o resultado final.
 🎯 Em evolução contínua
-Atualmente, estou aprofundando práticas de testes automatizados, Docker, containerização e preparação de aplicações para ambientes de execução e produção. Também sigo evoluindo em arquitetura de software, qualidade de código e desenvolvimento Full Stack.
+Atualmente, estou aprofundando práticas de testes automatizados, Docker, containerização e preparação de aplicações para ambientes de execução e produção. Também estou estudando integração de IA em aplicações, explorando como conectar modelos e serviços inteligentes ao backend para criar funcionalidades úteis — além de usar IA como ferramenta no próprio desenvolvimento. Sigo evoluindo em arquitetura de software, qualidade de código e desenvolvimento Full Stack.
 🤝 Vamos conversar?
-Estou aberto a oportunidades em Desenvolvimento de Software nas frentes de Backend, Frontend ou Full Stack, inclusive em equipes que trabalhem com tecnologias diferentes da minha stack atual. Embora minha principal afinidade seja com backend, tenho uma postura generalista e flexível: disposição para atuar em diferentes partes do desenvolvimento, aprender novas tecnologias e me adaptar às necessidades do time e do produto.
+Tem um desafio em Backend, Frontend ou Full Stack? Pode chamar! 👀
+
+Backend é onde tenho minha maior afinidade, mas também gosto de explorar o restante do desenvolvimento. Estou aberto a oportunidades em diferentes frentes, tecnologias e stacks — inclusive aquelas que ainda não fazem parte do meu dia a dia.
+
+Gosto de entender o problema, encontrar uma solução e aprender o que for necessário no caminho. Meu foco é resolver o problema, não defender uma linguagem. 🚀
 <p>
   <a href="https://linkedin.com/in/gabrielassis0001">LinkedIn</a> ·
   <a href="https://gabriel-assiss.github.io/meu-portifolio/">Portfólio</a> ·
   <a href="https://github.com/gabriel-assiss">GitHub</a>
 </p><div align="center">
-  <sub>Obrigado por visitar meu perfil. Fique à vontade para explorar meus projetos! ☕</sub>
+  <sub>Valeu pela visita! Explore os projetos, deixe uma estrela se algum deles ajudar e vamos trocar uma ideia. ☕</sub>
 </div>
